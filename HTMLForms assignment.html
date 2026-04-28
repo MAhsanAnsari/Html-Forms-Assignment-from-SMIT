@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms
+    </title>
+</head>
+<body>
+<fieldset>
+    <div class="main-card">
+        <form action="#" class="learning-form">
+            
+            <div class="form-header">
+                <legend><h2>Student Enrollment</h2></legend>
+            </div>
+
+            <fieldset class="section">
+                <legend>01. Personal Info</legend>
+                
+                <div class="field">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Type your name here..." required>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label>Password</label>
+                        <input type="password" minlength="5" maxlength="10" placeholder="Secret key (5-10 chars)" required>
+                    </div>
+                    <div class="field">
+                        <label>Date of Birth</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>Gender</label>
+                    <div class="radio-box">
+                        <input type="radio" name="g" id="m" required> <label for="m">Male</label>
+                        <input type="radio" name="g" id="f"> <label for="f">Female</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label>Nationality</label>
+                        <select>
+                            <option>Pakistan</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>City</label>
+                        <select>
+                            <option>Karachi</option>
+                            <option>Lahore</option>
+                            <option>Islamabad</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>02. Experience</legend>
+                <div class="field">
+                    <label>Years of Work (Min 5)</label>
+                    <input type="number" min="5" value="5">
+                </div>
+                <div class="field">
+                    <label>Qualification</label>
+                    <select>
+                        <option>Intermediate</option>
+                        <option>Graduate</option>
+                        <option>Masters</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>03. Your Interests</legend>
+                <div class="field">
+                    <label>Subjects you love (Hold Ctrl)</label>
+                    <select multiple class="multi-box">
+                        <option>UI/UX Design</option>
+                        <option>Frontend Dev</option>
+                        <option>Backend Dev</option>
+                        <option>Data Science</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="learn-btn">Submit My Work</button>
+        </form>
+    </div>
+</fieldset>
+</body>
+</html>
